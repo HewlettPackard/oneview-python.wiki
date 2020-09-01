@@ -2,3 +2,4 @@
 
 * [Home](https://github.com/HewlettPackard/oneview-python/wiki)
 * [Introduction](https://github.com/HewlettPackard/oneview-python/wiki#introduction)
+* [Python SDK Reference](https://github.com/HewlettPackard/oneview-python/wiki/HPE-OneView-Python-SDK-Reference)
