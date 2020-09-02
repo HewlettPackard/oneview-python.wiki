@@ -1,4 +1,4 @@
-Welcome to the oneview-python wiki!
+Welcome to the HPE OneView SDK for Python (oneview-python) wiki!
 
 # Introduction
 
@@ -6,26 +6,10 @@ HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud 
 
 The HPE OneView Python library provides a pure Python interface to the HPE OneView REST APIs. It depends on the [Python-Future](http://python-future.org/index.html) library to provide Python 2/3 compatibility. 
 
-[![PyPI version](https://badge.fury.io/py/hpeOneView.svg)](https://badge.fury.io/py/hpeOneView)
-[![Build Status](https://travis-ci.com/HewlettPackard/oneview-python.svg?branch=master)](https://travis-ci.com/HewlettPackard/oneview-python)
-[![Coverage Status](https://coveralls.io/repos/github/HewlettPackard/oneview-python/badge.svg?branch=master)](https://coveralls.io/github/HewlettPackard/oneview-python?branch=master)
-
-# HPE OneView SDK for Python
-
-This library provides a pure Python interface to the HPE OneView REST APIs.
-
-HPE OneView is a fresh approach to converged infrastructure management, inspired
-by the way you expect to work, with a single integrated view of your IT
-infrastructure.
-
-The HPE OneView Python library depends on the
-[Python-Future](http://python-future.org/index.html) library to provide Python
-2/3 compatibility. This will be installed automatically if you use the installation
-methods described below.
+This will be installed automatically if you use the installation methods described below.
 
 ### Running Examples with local docker container
-If you'd rather run the examples in a Docker container, you can use the Dockerfile at the top level of this repo.
-All you need is Docker and git (optional).
+If you'd rather run the examples in a Docker container, you can use the Dockerfile at the top level of this repo. All you need is Docker and git (optional).
 
 1. Clone this repo and cd into it:
    ```bash
@@ -106,7 +90,7 @@ A status of the HPE OneView REST interfaces that have been implemented in this P
 
 ## SDK Documentation
 
-The latest version of the SDK documentation can be found in the [SDK Documentation section](https://hewlettpackard.github.io/oneview-python/index.html).
+The latest version of the OneView Python SDK documentation can be found in the [SDK Documentation section](https://hewlettpackard.github.io/oneview-python/index.html).
 
 ## Logging
 
