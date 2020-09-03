@@ -97,7 +97,7 @@ The latest version of the OneView Python SDK documentation can be found in the [
 
 # Configuration
 
-### JSON:
+### 1. JSON:
 
 Connection properties for accessing the OneView appliance can be set in a JSON file.
 
@@ -114,7 +114,7 @@ oneview_client = OneViewClient.from_json_file('/path/config.json')
 
 :lock: Tip: Check the file permissions because the password is stored in clear-text.
 
-### Environment Variables:
+### 2. Environment Variables:
 
 Configuration can also be defined through environment variables:
 
@@ -144,7 +144,7 @@ oneview_client = OneViewClient.from_environment_variables()
 
 Note: If you have an active and valid login session and want to use it, define the ONEVIEWSDK_SESSIONID. When a sessionID is defined, it will be used for authentication (username and password will be ignored in this case).
 
-### Dictionary:
+### 3. Dictionary:
 
 You can also set the configuration using a dictionary. As described above, for authentication you can use username/password:
 
@@ -173,14 +173,14 @@ oneview_client = OneViewClient(config)
 
 :lock: Tip: Check the file permissions because the password is stored in clear-text.
 
-### Logging : How to configure logging?:
+### 4. Logging - How to configure logging?:
 
 This module uses Python’s Standard Library logging module. An example of how to configure logging is provided on [```/examples/logger.py```](/examples/logger.py).
 
 More information about the logging configuration can be found in the Python Documentation.
 
 
-### SSL Server Certificate:
+### 5. SSL Server Certificate:
 
 To enable the SDK to establish a SSL connection to the HPE OneView server, it is necessary to generate a CA Cert file containing the server credentials.
 
@@ -218,7 +218,7 @@ config = {
 }
 ```
 
-### Proxy Setting:
+### 6. Proxy Setting:
 
 If your environment requires a proxy, define the proxy properties in the JSON file using the following syntax:
 
@@ -230,38 +230,33 @@ OR export the `ONEVIEWSDK_PROXY` environment variable:
 export ONEVIEWSDK_PROXY='<proxy_host>:<proxy_port>'
 ```
 
-### Setting your OneView version
+### 7. Setting your OneView version
 
-The OneView Python SDK supports the API endpoints for HPE OneView 4.10, 4.20, 5.00, 5.20, 5.30.
+The OneView Python SDK now supports the API endpoints for HPE OneView 5.00, 5.20, 5.30, 5.40
 
-The current `default` HPE OneView version used by the Python SDK will pick the OneView appliance api version.
-
-To use a different API, you must set the API version on the OneViewClient configuration, either using the JSON configuration:
+The current `default` HPE OneView version used by the Python SDK will pick the OneView appliance API version. To use a different API, you must set the API version on the OneViewClient configuration, either using the JSON configuration:
 
 ```json
-"api_version": 800
+"api_version": 1600
 ```
 OR using the Environment variable:
 
 ```bash
-export ONEVIEWSDK_API_VERSION='800'
+export ONEVIEWSDK_API_VERSION='1600'
 ```
 
 If this property is not specified, it will fall back to the default value as per OneView appliance.
 
 The API list is as follows:
-
-- HPE OneView 4.10 API version: `800`
-- HPE OneView 4.20 API version: `1000`
 - HPE OneView 5.00 API version: `1200`
 - HPE OneView 5.20 API version: `1600`
 - HPE OneView 5.30 API version: `1800`
+- HPE OneView 5.40 API version: `2000`
 
-### HPE Synergy Image Streamer
 
-The OneView Python SDK also supports the API endpoints for HPE Synergy Image Streamer.
-To configure the SDK, you must set the Image Streamer IP on the OneViewClient configuration,
-either using the JSON configuration:
+### 8. HPE Synergy Image Streamer
+
+The OneView Python SDK also supports the API endpoints for HPE Synergy Image Streamer. To configure the SDK for Image Streamer, you must set the Image Streamer IP on the OneViewClient configuration, either using the JSON configuration:
 
 ```json
 "image_streamer_ip": "100.100.100.100"
@@ -273,10 +268,7 @@ OR using the Environment variable:
 export ONEVIEWSDK_IMAGE_STREAMER_IP='100.100.100.100'
 ```
 
-To create the ImageStreamerClient, you must call the `create_image_streamer_client`
-method from the pre-existent OneViewClient instance. Through the created
-ImageStreamerClient, you are able to access the API Clients of the
-Image Streamer resources:
+To create the ImageStreamerClient, you must call the `create_image_streamer_client` method from the pre-existent OneViewClient instance. Through the created ImageStreamerClient, you are able to access the API Clients of the Image Streamer resources:
 
 ```python
 image_streamer_client = oneview_client.create_image_streamer_client()
@@ -286,21 +278,22 @@ build_plans = image_streamer_client.build_plans.get_all()
 
 You can find more usage examples in the folder ```/examples/image_streamer```
 
-### OneView Connection Timeout
-By default the system timeout is used when connecting to OneView.  If you want to change this,
-then the timeout can be set by either:
+### 9. OneView Connection Timeout
+By default the system timeout is used when connecting to OneView.  If you want to change this, then the timeout can be set by either:
 
-1. Setting the appropriate environment variable:
-```bash
-export ONEVIEWSDK_CONNECTION_TIMEOUT='<connection time-out in seconds>'
-```
-
-2. Setting the time-out in the JSON configuration file using the following syntax:
+1. Setting the time-out in the JSON configuration file using the following syntax:
 ```json
 "timeout": <timeout in seconds>
 ```
 
-## Exception handling
+or
+
+2. Setting the appropriate environment variable:
+```bash
+export ONEVIEWSDK_CONNECTION_TIMEOUT='<connection time-out in seconds>'
+```
+
+### 10. Exception handling
 
 All exceptions raised by the OneView Python SDK inherit from HPEOneViewException.
 
@@ -328,7 +321,7 @@ except Exception as e:
     print(arg[1]) # e.oneview_reponse equivalent
 ```
 
-## Contributing and feature requests
+# Contributing and feature requests
 
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it. We are passionate about improving this project, and glad to accept help to make it better.
 
@@ -366,11 +359,11 @@ $ tox
 
 You can also check out examples of tests for different resources in the [tests](tests) folder.
 
-## License
+# License
 
 This project is licensed under the Apache license. Please see [LICENSE](LICENSE) for more information.
 
-## Version and changes
+# Version and Changes
 
 To view history and notes for this version, view the [Changelog](CHANGELOG.md)
 ***
