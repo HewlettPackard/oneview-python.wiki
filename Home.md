@@ -6,7 +6,38 @@ HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud 
 
 The HPE OneView Python library provides a pure Python interface to the HPE OneView REST APIs. It depends on the [Python-Future](http://python-future.org/index.html) library to provide Python 2/3 compatibility. 
 
-This will be installed automatically if you use the installation methods described below.
+# Installation
+
+HPE OneView SDK for Python can be installed automatically through any of the installation methods described below.
+
+## 1. From Source
+
+**Either:**
+
+> > ```bash
+> > $ git clone https://github.com/HewlettPackard/oneview-python.git
+> > $ cd oneview-python
+> > $ python setup.py install --user  # to install in the user directory (~/.local)
+> > $ sudo python setup.py install    # to install globally
+> > ```
+
+**Or if using PIP:**
+
+> > ```bash
+> > $ git clone https://github.com/HewlettPackard/oneview-python.git
+> > $ cd oneview-python
+> > $ pip install .
+> > ```
+
+## 2. From Pypi
+
+> > ```bash
+> > $ git clone https://github.com/HewlettPackard/oneview-python.git
+> > $ cd oneview-python
+> > $ pip install hpeOneView
+> > ```
+
+## 3. From Docker Image / Container
 
 ### Running Examples with local docker container
 If you'd rather run the examples in a Docker container, you can use the Dockerfile at the top level of this repo. All you need is Docker and git (optional).
@@ -52,55 +83,21 @@ $ docker pull hewlettpackardenterprise/hpe-oneview-sdk-for-python:v5.2.0-OV5.2
 $ docker run -it hewlettpackardenterprise/hpe-oneview-sdk-for-python:v5.2.0-OV5.2 /bin/sh
 ```
 
-
-## Installation
-
-### From source
-
-Either:
-
-```bash
-$ git clone https://github.com/HewlettPackard/oneview-python.git
-$ cd oneview-python
-$ python setup.py install --user  # to install in the user directory (~/.local)
-$ sudo python setup.py install    # to install globally
-```
-
-Or if using PIP:
-
-```bash
-$ git clone https://github.com/HewlettPackard/oneview-python.git
-$ cd oneview-python
-$ pip install .
-```
-
-Both installation methods work if you are using virtualenv, which you should be!
-
-### From Pypi
-
-```bash
-$ pip install hpeOneView
-```
+All above installation methods work if you are using virtualenv, which you should be!
 
 
-## API Implementation
+# API Implementation
 
 A status of the HPE OneView REST interfaces that have been implemented in this Python library can be found in the [Wiki section](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md).
 
 
-## SDK Documentation
+# SDK Documentation
 
 The latest version of the OneView Python SDK documentation can be found in the [SDK Documentation section](https://hewlettpackard.github.io/oneview-python/index.html).
 
-## Logging
+# Configuration
 
-This module uses Python’s Standard Library logging module. An example of how to configure logging is provided on [```/examples/logger.py```](/examples/logger.py).
-
-More information about the logging configuration can be found in the Python Documentation.
-
-## Configuration
-
-### JSON
+### JSON:
 
 Connection properties for accessing the OneView appliance can be set in a JSON file.
 
@@ -117,9 +114,9 @@ oneview_client = OneViewClient.from_json_file('/path/config.json')
 
 :lock: Tip: Check the file permissions because the password is stored in clear-text.
 
-### Environment Variables
+### Environment Variables:
 
-Configuration can also be stored in environment variables:
+Configuration can also be defined through environment variables:
 
 ```bash
 # Required
@@ -130,7 +127,6 @@ export ONEVIEWSDK_PASSWORD='secret123'
 # Or sessionID
 export ONEVIEWSDK_SESSIONID='123'
 
-
 # Optional
 export ONEVIEWSDK_API_VERSION='800'
 export ONEVIEWSDK_AUTH_LOGIN_DOMAIN='authdomain'
@@ -139,20 +135,18 @@ export ONEVIEWSDK_PROXY='<proxy_host>:<proxy_port>'
 export ONEVIEWSDK_CONNECTION_TIMEOUT='<connection time-out in seconds>'
 ```
 
-:lock: Tip: Make sure no unauthorized person has access to the environment variables, since the password is stored in clear-text.
-
-Note: If you have an active and valid login session and want to use it, define the ONEVIEWSDK_SESSIONID. When a sessionID is defined, it will be used for authentication (username and password will be ignored in this case).
-
 Once you have defined the environment variables, you can initialize the OneViewClient using the following code snippet:
 
 ```python
 oneview_client = OneViewClient.from_environment_variables()
 ```
+:lock: Tip: Make sure no unauthorized person has access to the environment variables, since the password is stored in clear-text.
 
-### Dictionary
+Note: If you have an active and valid login session and want to use it, define the ONEVIEWSDK_SESSIONID. When a sessionID is defined, it will be used for authentication (username and password will be ignored in this case).
+
+### Dictionary:
 
 You can also set the configuration using a dictionary. As described above, for authentication you can use username/password:
-
 
 ```python
 config = {
@@ -165,7 +159,6 @@ config = {
 ```
 
  or if you have an active and valid login session and want to use it, define the sessionID in the Credentials:
-
 
 ```python
 config = {
@@ -180,7 +173,14 @@ oneview_client = OneViewClient(config)
 
 :lock: Tip: Check the file permissions because the password is stored in clear-text.
 
-### SSL Server Certificate
+### Logging : How to configure logging?:
+
+This module uses Python’s Standard Library logging module. An example of how to configure logging is provided on [```/examples/logger.py```](/examples/logger.py).
+
+More information about the logging configuration can be found in the Python Documentation.
+
+
+### SSL Server Certificate:
 
 To enable the SDK to establish a SSL connection to the HPE OneView server, it is necessary to generate a CA Cert file containing the server credentials.
 
@@ -195,6 +195,7 @@ $ openssl s_client -showcerts -host <host> -port 443
 ... (HPE OneView Appliance certificate in base64 PEM encoding) ...
 -----END CERTIFICATE-----
 ```
+
 When using HPE Image Streamer, the server certificate for the HPE Image Streamer should also be added to the certificates file. Example:
 ```
 -----BEGIN CERTIFICATE-----
@@ -217,7 +218,7 @@ config = {
 }
 ```
 
-### Proxy
+### Proxy Setting:
 
 If your environment requires a proxy, define the proxy properties in the JSON file using the following syntax:
 
@@ -372,3 +373,4 @@ This project is licensed under the Apache license. Please see [LICENSE](LICENSE)
 ## Version and changes
 
 To view history and notes for this version, view the [Changelog](CHANGELOG.md)
+***
