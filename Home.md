@@ -8,6 +8,11 @@ The HPE OneView Python library provides a pure Python interface to the HPE OneVi
 
 You can find the latest supported HPE OneView Python SDK [here](https://github.com/HewlettPackard/oneview-python/releases/latest)
 
+Refer to 
+* Supported HPE OneView Python [APIs Implementation](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md) and 
+* Latest version of the OneView Python [SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
+
+
 # Installation
 
 HPE OneView SDK for Python can be installed automatically through any of the installation methods described below.
@@ -316,21 +321,21 @@ except Exception as e:
 
 # Additional Resources:
 
-* [Status of the HPE OneView REST APIs that have been implemented in this Python library](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md).
-
-* [Latest version of the OneView Python SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
-
 ### HPE OneView Documentation on the HPE Enterprise Information Library
 
-*[HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
-*[HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
-*[HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
-*[HPE OneView User Guide](http://hpe.com/info/OneView/docs)
-*[HPE OneView Online Help](http://hpe.com/info/OneView/docs)
-*[HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
-*[HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
-*[HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+* [HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+* [HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView User Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView Online Help](http://hpe.com/info/OneView/docs)
+* [HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
+* [HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
 
+### HPE OneView Community
+* [HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
+
+Learn more about HPE OneView at [hpe.com/info/oneview](hpe.com/info/oneview)
 
 # Contributing and feature requests
 
