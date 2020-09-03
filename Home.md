@@ -171,14 +171,14 @@ oneview_client = OneViewClient(config)
 
 :lock: Tip: Check the file permissions because the password is stored in clear-text.
 
-### 4. Logging - How to configure logging?:
+### 4. Logging for Troubleshooting:
 
 This module uses Python’s Standard Library logging module. An example of how to configure logging is provided on [```/examples/logger.py```](/examples/logger.py).
 
 More information about the logging configuration can be found in the Python Documentation.
 
 
-### 5. SSL Server Certificate:
+### 5. SSL Server Certificates:
 
 To enable the SDK to establish a SSL connection to the HPE OneView server, it is necessary to generate a CA Cert file containing the server credentials.
 
@@ -228,14 +228,14 @@ OR export the `ONEVIEWSDK_PROXY` environment variable:
 export ONEVIEWSDK_PROXY='<proxy_host>:<proxy_port>'
 ```
 
-### 7. Setting your OneView version
+### 7. Setting your OneView version:
 
 The OneView Python SDK now supports the API endpoints for HPE OneView 5.00, 5.20, 5.30, 5.40
 
 The current `default` HPE OneView version used by the Python SDK will pick the OneView appliance API version. To use a different API, you must set the API version on the OneViewClient configuration, either using the JSON configuration:
 
 ```json
-"api_version": 1600
+"api_version": "1600"
 ```
 OR using the Environment variable:
 
@@ -252,7 +252,7 @@ The API list is as follows:
 - HPE OneView 5.40 API version: `2000`
 
 
-### 8. HPE Synergy Image Streamer
+### 8. HPE Synergy Image Streamer:
 
 The OneView Python SDK also supports the API endpoints for HPE Synergy Image Streamer. To configure the SDK for Image Streamer, you must set the Image Streamer IP on the OneViewClient configuration, either using the JSON configuration:
 
@@ -276,7 +276,8 @@ build_plans = image_streamer_client.build_plans.get_all()
 
 You can find more usage examples in the folder ```/examples/image_streamer```
 
-### 9. OneView Connection Timeout
+### 9. OneView Connection Timeout:
+
 By default the system timeout is used when connecting to OneView.  If you want to change this, then the timeout can be set by either:
 
 1. Setting the time-out in the JSON configuration file using the following syntax:
@@ -291,7 +292,7 @@ or
 export ONEVIEWSDK_CONNECTION_TIMEOUT='<connection time-out in seconds>'
 ```
 
-### 10. Exception handling
+### 10. Exception handling:
 
 All exceptions raised by the OneView Python SDK inherit from HPEOneViewException.
 
@@ -319,7 +320,7 @@ except Exception as e:
     print(arg[1]) # e.oneview_reponse equivalent
 ```
 
-# Additional Resources:
+# Additional Resources
 
 ### SDKs for HPE OneView 
 
