@@ -324,6 +324,7 @@ except Exception as e:
 * [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
 * [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
 * [HPE OneView Ansible Library](https://github.com/HewlettPackard/oneview-ansible)
+* [HPE OneView Ruby Library](https://github.com/HewlettPackard/oneview-sdk-ruby)
 
 ### HPE OneView Documentation on the HPE Enterprise Information Library
 
