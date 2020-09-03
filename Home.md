@@ -88,15 +88,6 @@ $ docker run -it hewlettpackardenterprise/hpe-oneview-sdk-for-python:v5.2.0-OV5.
 All above installation methods work if you are using virtualenv, which you should be!
 
 
-# API Implementation
-
-A status of the HPE OneView REST interfaces that have been implemented in this Python library can be found in the [Wiki section](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md).
-
-
-# SDK Documentation
-
-The latest version of the OneView Python SDK documentation can be found in the [SDK Documentation section](https://hewlettpackard.github.io/oneview-python/index.html).
-
 # Configuration
 
 ### 1. JSON:
@@ -322,6 +313,24 @@ except Exception as e:
 	print(arg[0]) # e.msg equivalent
     print(arg[1]) # e.oneview_reponse equivalent
 ```
+
+# Additional Resources:
+
+* [Status of the HPE OneView REST APIs that have been implemented in this Python library](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md).
+
+* [Latest version of the OneView Python SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
+
+### HPE OneView Documentation on the HPE Enterprise Information Library
+
+*[HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+*[HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+*[HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
+*[HPE OneView User Guide](http://hpe.com/info/OneView/docs)
+*[HPE OneView Online Help](http://hpe.com/info/OneView/docs)
+*[HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
+*[HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
+*[HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
+
 
 # Contributing and feature requests
 
