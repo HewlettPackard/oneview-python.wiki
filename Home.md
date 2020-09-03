@@ -321,10 +321,15 @@ except Exception as e:
 
 # Additional Resources:
 
+### SDKs for HPE OneView 
+
 * [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
 * [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
 * [HPE OneView Ansible Library](https://github.com/HewlettPackard/oneview-ansible)
 * [HPE OneView Ruby Library](https://github.com/HewlettPackard/oneview-sdk-ruby)
+* [HPE OneView Go Language Library](https://github.com/HewlettPackard/oneview-golang)
+* [HPE OneView Terraform Library](https://github.com/HewlettPackard/terraform-provider-oneview)
+
 
 ### HPE OneView Documentation on the HPE Enterprise Information Library
 
