@@ -381,10 +381,10 @@ Learn more about HPE OneView at [hpe.com/info/oneview](hpe.com/info/oneview)
 
 # License
 
-This project is licensed under the Apache license. Please see [LICENSE](LICENSE) for more information.
+This project is licensed under the Apache license. Please see [LICENSE](https://github.com/HewlettPackard/oneview-python/blob/master/LICENSE) for more information.
 
 ***
 
 # Version and Changes
 
-To view history and notes for this version, view the [Changelog](CHANGELOG.md)
+To view history and notes for this version, view the [Changelog](https://github.com/HewlettPackard/oneview-python/blob/master/CHANGELOG.md)
