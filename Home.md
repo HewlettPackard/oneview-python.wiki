@@ -13,6 +13,9 @@ Refer to
 * Latest version of the OneView Python [SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
 
 
+***
+
+
 # Installation
 
 HPE OneView SDK for Python can be installed automatically through any of the installation methods described below.
@@ -92,6 +95,7 @@ $ docker run -it hewlettpackardenterprise/hpe-oneview-sdk-for-python:v5.2.0-OV5.
 
 All above installation methods work if you are using virtualenv, which you should be!
 
+***
 
 # Configuration
 
@@ -320,6 +324,8 @@ except Exception as e:
     print(arg[1]) # e.oneview_reponse equivalent
 ```
 
+***
+
 # Additional Resources
 
 ### SDKs for HPE OneView 
@@ -348,11 +354,14 @@ except Exception as e:
 
 Learn more about HPE OneView at [hpe.com/info/oneview](hpe.com/info/oneview)
 
+***
+
 # License
 
 This project is licensed under the Apache license. Please see [LICENSE](LICENSE) for more information.
 
+***
+
 # Version and Changes
 
 To view history and notes for this version, view the [Changelog](CHANGELOG.md)
-***
