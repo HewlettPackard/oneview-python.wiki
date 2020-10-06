@@ -10,7 +10,7 @@ You can find the latest supported HPE OneView Python SDK [here](https://github.c
 
 Refer to 
 * Supported HPE OneView Python [APIs Implementation](https://github.com/HewlettPackard/oneview-python/blob/master/endpoints-support.md) and 
-* Latest version of the OneView Python [SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
+* OneView Python SDK Reference documentation [SDK documentation](https://hewlettpackard.github.io/oneview-python/index.html).
 
 
 ***
